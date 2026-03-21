@@ -8,7 +8,7 @@ library("gravity")
 nbpml = read.csv("https://raw.githubusercontent.com/timbulwidodostp/nbpml/main/nbpml/nbpml.csv",sep = ";")
 nbpml$lgdp_o <- log(nbpml$gdp_o)
 nbpml$lgdp_d <- log(nbpml$gdp_d)
-nbpml <- gpml(dependent_variable = "flow", dist = "distw", additional_regressors = c("rta", "lgdp_o", "lgdp_d"), vce_robust = TRUE, data = nbpml)
+nbpml <- nbpml(dependent_variable = "flow", dist = "distw", additional_regressors = c("rta", "lgdp_o", "lgdp_d"), vce_robust = TRUE, data = nbpml)
 summary(nbpml)
 # Negative Binomial Pseudo Maximum Likelihood (NBPML) Use nbpml (gravity) With (In) R Software
 # Olah Data Semarang
