@@ -1,6 +1,8 @@
 # nbpml
 Negative Binomial Pseudo Maximum Likelihood (NBPML) Use nbpml (gravity) With (In) R Software
 
+https://www.youtube.com/watch?v=o8JcwJvDMJE
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
